@@ -1,5 +1,12 @@
 # Separate deterministic UVM/SVA adapters
 
+## Accepted merged-source release
+
+[The accepted 23/23 report](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/60b2db25bf007b17d530389cb26a71578f5c28f8/reports/axil-uvm-merged-2026-11-09/SUMMARY.md) records fresh detached AMBA `cdbb7b1d2e1ae73e621f9de884119c44b19efd99`, unchanged DUT `faf43379b24a524999eb2c8ad7e100cde35054c3`, and actual aggregate/wrapper exits 0. Use its [tested merged-source reproduction](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/60b2db25bf007b17d530389cb26a71578f5c28f8/reports/axil-uvm-merged-2026-11-09/SUMMARY.md#reproduce-the-merged-source) for the completed milestone. The 23 substeps include three RTL targets, 14 assertion controls and six request-oracle controls. Both implementation and adapter-documentation PRs are merged.
+
+The earlier corrected candidate and old-versus-corrected fault evidence below remain separately labelled. The merged closeout repeated the complete 23-entry inventory; it did not rerun the separate old-checker or data/address/progress fault campaigns.
+
+
 The reusable implementation lives in
 [AMBA-Protocol-Verification](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/4278d78cdc41edc64f33507ee9e1b4172ff83768/docs/DETERMINISTIC_AXIL_UVM.md)
 at source revision `1263410134a27dda2c93741c3aa526001bf4469a`.
@@ -28,7 +35,7 @@ the assertions. Deterministic sequences exercise all 16 strobes, AW-first,
 W-first and simultaneous acceptance where controllable, independent READY
 stalls, slave B/R backpressure, address boundaries and pending-transaction reset.
 
-## Reproduce from the locked AMBA source
+## Historical corrected-candidate qualification and reproduction
 
 The [corrected fresh-clone evidence](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/4278d78cdc41edc64f33507ee9e1b4172ff83768/reports/axil-uvm-corrective-2026-11-09/SUMMARY.md)
 records **23/23 required substeps PASS, wrapper exit 0** at corrected source
